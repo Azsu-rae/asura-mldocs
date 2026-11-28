@@ -1,9 +1,21 @@
 
-https://claude.ai/chat/bc003cb3-021a-4ff9-936c-09e535a6a575
-https://www.youtube.com/watch?v=aircAruvnKk
-https://bootcamp-2026.vercel.app/#/
-# What is an Artificial Neural Network?
+- motivate the subject of ANNs by modeling linear regression with a single-layer perceptron and logistic regression by multi-layer perceptron
 
+# 1. Definitions (from Wikipedia)
+
+## 1.1. [Artificial Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)):
+"
+	*In [machine learning](https://en.wikipedia.org/wiki/Machine_learning "Machine learning"), a **neural network** (**NN**) or **artificial neural network** (**ANN**) is a [computational model](https://en.wikipedia.org/wiki/Computational_model "Computational model") inspired by the structure and functions of [biological neural networks](https://en.wikipedia.org/wiki/Biological_neural_networks "Biological neural networks").[1](https://en.wikipedia.org/wiki/Neural_network_\(machine_learning\)#cite_note-1)[2](https://en.wikipedia.org/wiki/Neural_network_\(machine_learning\)#cite_note-2)[3](https://en.wikipedia.org/wiki/Neural_network_\(machine_learning\)#cite_note-3)***
+	.
+	*A neural network consists of connected units or nodes called [artificial neurons](https://en.wikipedia.org/wiki/Artificial_neuron "Artificial neuron"), which loosely model the [neurons](https://en.wikipedia.org/wiki/Neuron "Neuron") in the brain. These are connected by edges, which model the [synapses](https://en.wikipedia.org/wiki/Synapse "Synapse") in the brain. Each artificial neuron receives signals from connected neurons, then processes them and sends a signal to other connected neurons. The "signal" is a [real number](https://en.wikipedia.org/wiki/Real_number "Real number"), and the output of each neuron is computed by some non-linear function of the totality of its inputs, called the [activation function](https://en.wikipedia.org/wiki/Activation_function "Activation function"). The strength of the signal at each connection is determined by a weight, which adjusts as part of the training process.
+	.	
+	Groups of neurons are aggregated into layers. Each layer performs a transformation on its inputs. Signals travel from the first layer (the input layer) to the last layer (the output layer), typically passing through multiple intermediate layers ([hidden layers](https://en.wikipedia.org/wiki/Hidden_layer "Hidden layer")). A network is typically called a [deep neural network](https://en.wikipedia.org/wiki/Deep_neural_network "Deep neural network") if it has at least two hidden layers. Deep neural networks are capable of learning sophisticated hierarchical representations.[4](https://en.wikipedia.org/wiki/Neural_network_\(machine_learning\)#cite_note-4)[5](https://en.wikipedia.org/wiki/Neural_network_\(machine_learning\)#cite_note-5)
+	.
+	Training neural networks is a compute-intensive process, accelerated by the use of [graphics processing units](https://en.wikipedia.org/wiki/Graphics_processing_units "Graphics processing units") (GPUs), and large datasets.
+
+<div align="center" width="100%" height="100%">
+	<img src="assets/MLP.svg">
+</div>
 ## Definition
 
 In machine learning, A **Neuron** is a mathematical structure _vaguely_ inspired by the biological neuron, so let's start by looking at that first. from Wikipedia:
