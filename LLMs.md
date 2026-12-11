@@ -3,6 +3,8 @@ Several of these are recent (2024–2025), so I checked the original papers. One
 
 ## 1. The masked / diffusion family
 
+> Deep dive on MDLM → LLaDA → LLaDA-MoE: [[MDLM-LLaDA-lineage]]
+
 ### MLM: Masked Language Modeling
 
 **What it is.** Randomly hide some tokens (BERT hides 15%, replacing them with `[MASK]`), then train the model to predict them using context on _both_ sides. This lets the model be bidirectional at every layer, which a left-to-right LM can't be.

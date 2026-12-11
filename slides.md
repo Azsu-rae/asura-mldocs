@@ -18,6 +18,20 @@ ELMo · GPT · BERT, and the fifteen years before them
 
 ---
 
+<!-- _class: lead -->
+
+# Disclaimer
+
+## Viewer discretion is advised
+
+The speaker is **not an expert** in this field. Every effort has been made to keep this presentation accurate, and it is still entirely possible that at some point I will start **lying my ass off** with total confidence.
+
+Claims are believed accurate at time of writing. Dates, numbers, and attributions should be verified against the original papers before you go and cite any of this shit.
+
+Questions are welcome. Correct answers are not guaranteed.
+
+---
+
 ## Roadmap
 
 1. **Prelude (2003–2014):** neural LMs and static embeddings
