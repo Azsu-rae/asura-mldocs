@@ -1,0 +1,2 @@
+- The first serious LM
+- Learns a word-embedding table *as a by-product* of predicting the next word

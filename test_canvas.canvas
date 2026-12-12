@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"y2017","type":"text","text":"**2017**","x":0,"y":0,"width":120,"height":60,"color":"#5B7CFA"},
+		{"id":"c2017","type":"text","text":"## Founding\n\nWe created a partnership, founded a company and began work on our original concept.","x":-70,"y":-330,"width":260,"height":230,"color":"#5B7CFA"},
+		{"id":"y2018","type":"text","text":"**2018**","x":400,"y":0,"width":120,"height":60,"color":"#7470F7"},
+		{"id":"c2018","type":"text","text":"## Seed Funding\n\nPitching the idea to family, friends and our network, we raised enough seed funding to build an MVP.","x":330,"y":-460,"width":260,"height":230,"color":"#7470F7"},
+		{"id":"y2019","type":"text","text":"**2019**","x":800,"y":0,"width":120,"height":60,"color":"#8E63F2"},
+		{"id":"c2019","type":"text","text":"## Accelerator\n\nThis opportunity gave us a sounding board and opened lots of doors, including development capital from a knowledgeable and patient partner.","x":730,"y":-620,"width":260,"height":230,"color":"#8E63F2"},
+		{"id":"y2020","type":"text","text":"**2020**","x":1200,"y":0,"width":120,"height":60,"color":"#B05BE2"},
+		{"id":"c2020","type":"text","text":"## Beta\n\nWe launched a private beta version of our app. The feedback was exceptional and encouraging. We knew we had a hit.","x":1130,"y":-400,"width":260,"height":230,"color":"#B05BE2"},
+		{"id":"y2021","type":"text","text":"**2021**","x":1600,"y":0,"width":120,"height":60,"color":"#D057CB"},
+		{"id":"c2021","type":"text","text":"## Launch\n\nAfter three years of work and lots of stakeholder input and support, we finally went live.","x":1530,"y":-580,"width":260,"height":230,"color":"#D057CB"},
+		{"id":"y2022","type":"text","text":"**2022**","x":2000,"y":0,"width":120,"height":60,"color":"#EA5AAA"},
+		{"id":"c2022","type":"text","text":"## Series A Funding\n\nOn the heels of our launch, VC investment allowed us to scale up and expand into new markets.","x":1930,"y":-440,"width":260,"height":230,"color":"#EA5AAA"}
+	],
+	"edges":[
+		{"id":"e2017","fromNode":"c2017","fromSide":"bottom","toNode":"y2017","toSide":"top","toEnd":"none","color":"#5B7CFA"},
+		{"id":"e2018","fromNode":"c2018","fromSide":"bottom","toNode":"y2018","toSide":"top","toEnd":"none","color":"#7470F7"},
+		{"id":"l2017","fromNode":"y2017","fromSide":"right","toNode":"y2018","toSide":"left","toEnd":"none","color":"#7470F7"},
+		{"id":"e2019","fromNode":"c2019","fromSide":"bottom","toNode":"y2019","toSide":"top","toEnd":"none","color":"#8E63F2"},
+		{"id":"l2018","fromNode":"y2018","fromSide":"right","toNode":"y2019","toSide":"left","toEnd":"none","color":"#8E63F2"},
+		{"id":"e2020","fromNode":"c2020","fromSide":"bottom","toNode":"y2020","toSide":"top","toEnd":"none","color":"#B05BE2"},
+		{"id":"l2019","fromNode":"y2019","fromSide":"right","toNode":"y2020","toSide":"left","toEnd":"none","color":"#B05BE2"},
+		{"id":"e2021","fromNode":"c2021","fromSide":"bottom","toNode":"y2021","toSide":"top","toEnd":"none","color":"#D057CB"},
+		{"id":"l2020","fromNode":"y2020","fromSide":"right","toNode":"y2021","toSide":"left","toEnd":"none","color":"#D057CB"},
+		{"id":"e2022","fromNode":"c2022","fromSide":"bottom","toNode":"y2022","toSide":"top","toEnd":"none","color":"#EA5AAA"},
+		{"id":"l2021","fromNode":"y2021","fromSide":"right","toNode":"y2022","toSide":"left","toEnd":"none","color":"#EA5AAA"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

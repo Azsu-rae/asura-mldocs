@@ -1,0 +1,2 @@
+- Pretrains embeddings on unlabeled text, reuses them for POS, chunking, NER, SRL
+- An early statement of the **transfer-learning thesis**
