@@ -9,7 +9,6 @@ slides/
 media/
 __pycache__/
 
-.obsidian
 !.gitignore
 
 UNI/*
