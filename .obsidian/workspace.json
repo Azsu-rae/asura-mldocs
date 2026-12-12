@@ -1,0 +1,284 @@
+{
+  "main": {
+    "id": "de735123e56245ab",
+    "type": "split",
+    "children": [
+      {
+        "id": "689874f6853f8e93",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d9a712b2254f06a",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 122.7148630688812,
+                  "y": -72.00426146708494,
+                  "zoom": -0.6666666401757144
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "00902a6c22be49da",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NLP.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "NLP"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bdcc0d95e4b1eaf0",
+    "type": "split",
+    "children": [
+      {
+        "id": "62e7f046849b821c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da5a49fbbd4e15d8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f5fa09f1fa11b235",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "87d146fd2c33b6b7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 303.79816818237305
+  },
+  "right": {
+    "id": "5cd929258dd727fe",
+    "type": "split",
+    "children": [
+      {
+        "id": "db4e0333377ca47f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dfe3bd96a3780462",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "NLP.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "6a17f906122b438e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MNIST.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "be4c5807e36d4399",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1ac51adf05e05a7f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8f07e8246fd553c6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Distributed Representations of Words and Phrases\nand their Compositionality.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "734819733f958f19",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "93858e0bbe9a347f",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Untitled.canvas"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "2d9a712b2254f06a",
+  "lastOpenFiles": [
+    "NLP.md",
+    "NLP/Recurrent Neural Network Based Language Model.md",
+    "Untitled.canvas",
+    "NLP/NLP (Almost) from Scratch.md",
+    "NLP/A Neural Probabilistic Language Model.md",
+    "NLP/NLP (Almost) from Scratch.pdf",
+    "advanced canvas.canvas",
+    "test_canvas.canvas",
+    "NLP/Recurrent neural network based language model.pdf",
+    "NLP/Exploring the Limits of Language Modeling.pdf",
+    "NLP/A Neural Probabilistic Language Model.pdf",
+    "NLP.md~",
+    "slides.md",
+    "NLP/NLP.md",
+    "slides.pdf",
+    "NLP/Distributed Representations of Words and Phrases and their Compositionality.pdf",
+    "NLP/bag-ofwords.md",
+    "NLP/Attention Is All You Need.pdf",
+    "assets/full_docs/IntroductionToReinforcementLearning.tex",
+    "assets/full_docs",
+    "assets/slides.md",
+    "assets/Pasted Image 20261207205802_601.png",
+    "assets/README.md",
+    "assets/media/texts/1a6ce51cf0062f13.svg",
+    "assets/Excalidraw/Drawing 2026-12-07 20.51.24.excalidraw.md",
+    "assets/Excalidraw/Drawing 2026-10-01 18.11.31.excalidraw.md",
+    "assets/diagrams/ann.svg",
+    "assets/diagrams/neuron.svg",
+    "assets/diagrams/test.svg",
+    "assets/diagrams/mnist.svg",
+    "assets/diagrams/kth_neuron.svg",
+    "assets/diagrams/cross_layer.svg",
+    "assets/diagrams/MLP.svg",
+    "assets/diagrams/gradient_descent_example.svg",
+    "README.md",
+    "Quantum ML.md",
+    "Deep Learning/DL Applications.md",
+    "Machine Learning/How can machines learn?.md",
+    "bag-ofwords.md",
+    "Deep Learning/U-Net.md",
+    "Deep Learning/Transformers.md",
+    "Deep Learning/NextGen.md",
+    "Deep Learning/Generative AI.md",
+    "Deep Learning/CNNs.md",
+    "Deep Learning/Analog AI.md",
+    "Computer Vision/HOG, LBP, and SURF.md",
+    "Excalidraw/Drawing 2026-12-07 20.51.24.excalidraw.md",
+    "MLM.md"
+  ]
+}
