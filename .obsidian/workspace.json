@@ -1,24 +1,20 @@
 {
   "main": {
-    "id": "7dd679e9f75cad52",
+    "id": "de735123e56245ab",
     "type": "split",
     "children": [
       {
-        "id": "ea3ded7e3e78c460",
+        "id": "689874f6853f8e93",
         "type": "tabs",
         "children": [
           {
-            "id": "45f501dd8a876ce2",
+            "id": "00902a6c22be49da",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "VLMs.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "VLMs"
+              "title": "New tab"
             }
           }
         ]
@@ -27,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "0036d80ee8e77318",
+    "id": "bdcc0d95e4b1eaf0",
     "type": "split",
     "children": [
       {
-        "id": "6d05646d6acfbcbf",
+        "id": "62e7f046849b821c",
         "type": "tabs",
         "children": [
           {
-            "id": "9ddefbed2af5d354",
+            "id": "da5a49fbbd4e15d8",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +46,7 @@
             }
           },
           {
-            "id": "cd28026f8cc4ec26",
+            "id": "f5fa09f1fa11b235",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +63,7 @@
             }
           },
           {
-            "id": "80dd540cc49d38f4",
+            "id": "87d146fd2c33b6b7",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,23 +79,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 303.79816818237305
   },
   "right": {
-    "id": "3a60259f583ea4e7",
+    "id": "5cd929258dd727fe",
     "type": "split",
     "children": [
       {
-        "id": "c5b082675f8dab1e",
+        "id": "db4e0333377ca47f",
         "type": "tabs",
         "children": [
           {
-            "id": "48d98e45a84a3dce",
+            "id": "dfe3bd96a3780462",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Machine Learning/Neural Networks/MNIST.md",
+                "file": "NLP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,12 +109,12 @@
             }
           },
           {
-            "id": "30b50cef0286082b",
+            "id": "6a17f906122b438e",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Deep Learning/Generative AI.md",
+                "file": "MNIST.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -127,7 +123,7 @@
             }
           },
           {
-            "id": "00d6c8c3cf308025",
+            "id": "be4c5807e36d4399",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -142,7 +138,7 @@
             }
           },
           {
-            "id": "482a3a15e5c6e8aa",
+            "id": "1ac51adf05e05a7f",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -156,12 +152,12 @@
             }
           },
           {
-            "id": "50a48ad5247be382",
+            "id": "8f07e8246fd553c6",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Deep Learning/Generative AI.md",
+                "file": "Distributed Representations of Words and Phrases\nand their Compositionality.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -171,13 +167,23 @@
             }
           },
           {
-            "id": "4d8d46ee0fe067b3",
+            "id": "734819733f958f19",
             "type": "leaf",
             "state": {
               "type": "git-view",
               "state": {},
               "icon": "git-pull-request",
               "title": "Source Control"
+            }
+          },
+          {
+            "id": "93858e0bbe9a347f",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {},
+              "icon": "lucide-info",
+              "title": "File properties"
             }
           }
         ],
@@ -196,60 +202,60 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9ddefbed2af5d354",
+  "active": "da5a49fbbd4e15d8",
   "lastOpenFiles": [
-    "Quantum ML.md",
-    "Untitled.md",
-    "Untitled 1.md",
-    "NLP/Sequence to Sequence Learningwith Neural Networks.md",
-    "slides.md",
-    "slides.pdf",
-    "test_canvas.canvas",
-    "Untitled.base",
-    "advanced canvas.canvas",
-    "NLP/NLP.md",
+    "Untitled.canvas",
+    "VLMs.md",
     "NLP/Timeline.canvas",
-    "NLP/Recurrent Neural Network Based Language Model.md",
-    "NLP/NLP (Almost) from Scratch.md",
-    "NLP/Exploring the Limits of Language Modeling.pdf",
+    "NLP/Sequence to Sequence Learningwith Neural Networks.md",
+    "NLP/Sequence to Sequence Learning with Neural Networks.pdf",
     "NLP/GloVe - Global Vectors for Word Representation.md",
     "NLP/Enriching Word Vectors with Subword Information.md",
-    "NLP/Enriching Word Vectors with Subword Information.pdf",
-    "NLP/Sequence to Sequence Learning with Neural Networks.pdf",
-    "NLP/Distributed Representations of Words and Phrases and their Compositionality.pdf",
-    "NLP/GloVe: Global Vectors for Word Representation.pdf",
     "NLP/Distributed Representations of Words and Phrases and their Compositionality.md",
-    "NLP/Learned in Translation: Contextualized Word Vectors.pdf",
-    "Deep Learning/Generative AI.md",
+    "NLP.md",
+    "NLP/Recurrent Neural Network Based Language Model.md",
+    "NLP/NLP (Almost) from Scratch.md",
     "NLP/A Neural Probabilistic Language Model.md",
-    "VLMs.md",
-    "Deep Learning/Transformers.md",
-    "NLP/LLMs.md",
-    "assets/tex_docs/IntroductionToReinforcementLearning.tex",
-    "assets/marp-themes/vibes.css",
+    "NLP/NLP (Almost) from Scratch.pdf",
+    "advanced canvas.canvas",
+    "test_canvas.canvas",
+    "NLP/Recurrent neural network based language model.pdf",
+    "NLP/Exploring the Limits of Language Modeling.pdf",
+    "NLP/A Neural Probabilistic Language Model.pdf",
+    "NLP.md~",
+    "slides.md",
+    "NLP/NLP.md",
+    "slides.pdf",
+    "NLP/Distributed Representations of Words and Phrases and their Compositionality.pdf",
+    "NLP/bag-ofwords.md",
+    "NLP/Attention Is All You Need.pdf",
+    "assets/full_docs/IntroductionToReinforcementLearning.tex",
+    "assets/slides.md",
+    "assets/Pasted Image 20261207205802_601.png",
+    "assets/README.md",
+    "assets/media/texts/1a6ce51cf0062f13.svg",
     "assets/Excalidraw/Drawing 2026-12-07 20.51.24.excalidraw.md",
     "assets/Excalidraw/Drawing 2026-10-01 18.11.31.excalidraw.md",
-    "assets/diagrams/test.svg",
+    "assets/diagrams/ann.svg",
     "assets/diagrams/neuron.svg",
+    "assets/diagrams/test.svg",
     "assets/diagrams/mnist.svg",
     "assets/diagrams/kth_neuron.svg",
-    "assets/diagrams/gradient_descent_example.svg",
     "assets/diagrams/cross_layer.svg",
-    "assets/diagrams/ann.svg",
     "assets/diagrams/MLP.svg",
-    "assets/README.md",
-    "assets/Pasted Image 20261207205802_601.png",
-    "NLP/bag-ofwords.md",
-    "NLP/MLM.md",
-    "NLP/MDLM-LLaDA-lineage.md",
-    "NLP/LLaDA.md",
-    "NLP/LLaDA-MoE.md",
-    "CV/SAM.md",
-    "LLaDA-MoE.md",
-    "assets/MLP.svg"
+    "assets/diagrams/gradient_descent_example.svg",
+    "README.md",
+    "Quantum ML.md",
+    "Deep Learning/DL Applications.md",
+    "Machine Learning/How can machines learn?.md",
+    "bag-ofwords.md",
+    "Deep Learning/U-Net.md",
+    "Deep Learning/Transformers.md",
+    "Deep Learning/NextGen.md",
+    "Deep Learning/Generative AI.md"
   ]
 }
