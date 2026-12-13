@@ -1,0 +1,2 @@
+- skip-gram and CBOW
+- Cheap, scalable, and the famous *king − man + woman ≈ queen*
